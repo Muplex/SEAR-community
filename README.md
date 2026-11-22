@@ -43,7 +43,7 @@ SEAR's source code is not here. SEAR is free.
 
 > 🇮🇹 Più sotto c'è un riassunto in italiano.
 
-> **Status: SEAR 1.4.0, Windows only — an FM3 with firmware 13.00, an FM9 with firmware 12.00 or an Axe-Fx III with firmware 33.01 or 33.02.**
+> **Status: SEAR 1.4.1, Windows only — an FM3 with firmware 13.00, an FM9 with firmware 12.00 or an Axe-Fx III with firmware 33.01 or 33.02.**
 > SEAR reads the firmware: a version it does not know yet is checked by SEAR itself from your editor's files and used at once when nothing
 > SEAR relies on has moved; otherwise it waits for the developer's check. It is tested on one FM3, one FM9 and one Axe-Fx III so far:
 > please report what goes wrong.
@@ -71,7 +71,8 @@ SEAR's source code is not here. SEAR is free.
   others. **⟲ Recall** rebuilds it on the FM3 in about a minute and leaves alone the scenes that are already right.
 - **👂 Tweak by ear.** *Boxy*, *dull*, *fizzy*, *thin*, *muddy*, *boomy*, *doesn't cut through*, *more gain*, *too wet*, *too
   quiet*… SEAR plays two ready-made corrections on your FM3 for you to compare with the record, at the volume of the run as it
-  is now. The one you keep stays with that run, and every recall applies it again.
+  is now. The one you keep stays with that run, and every recall applies it again. Already know what a tweak does? Set it
+  without trying, and **⟲ Recall all** sends every song's tweaks to the unit, one song at a time.
 - **🎸 Play along.** The record, or the record **without its guitar**, plays from the FM3 (its OUT 1 and headphone jack)
   while you play through your song preset, and SEAR **switches the scenes** at the points you marked on a coloured scene bar.
 - **🎤 Setlists and the Stage.** Build your setlists, check them with a traffic light, and play the evening on the Stage:
@@ -160,7 +161,8 @@ Releases, note di versione, segnalazioni, idee, domande); il codice non è qui.
     poi lo screening dei rig e dei 2048 cab di fabbrica e la taratura delle manopole sul tuo FM3;
   - un run già buono si continua invece di ripartire da zero;
   - mette una canzone intera in un preset (una scena per sezione) con ⟲ Richiama;
-  - 👂 ritocchi a orecchio (*inscatolato*, *spento*, *zanzaroso*, *magro*, *fangoso*, *non buca*, *più gain*…);
+  - 👂 ritocchi a orecchio (*inscatolato*, *spento*, *zanzaroso*, *magro*, *fangoso*, *non buca*, *più gain*…), anche con **Imposta senza
+    provare**, e **⟲ Richiama tutte** per portarli sull'unità una canzone alla volta;
   - 🎸 **Suona con il brano**: il disco, anche senza la sua chitarra, esce dall'FM3 e SEAR cambia le scene nei punti che hai segnato;
   - 🎤 **Le mie scalette** e il **Palco**: il semaforo controlla la serata, SEAR prepara il rig di ogni brano nella pausa, il
     batterista vede i battiti e le battute veri del brano, il cantante il testo (da LRCLIB, disattivabile nelle Impostazioni);
