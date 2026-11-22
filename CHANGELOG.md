@@ -3,6 +3,29 @@
 What changed in each SEAR version. The newest first. SEAR's own "Check for updates" and its automatic update read
 [`latest.json`](latest.json).
 
+## 1.4.1 — 2026-11-22
+
+**Tone**
+- **The score now listens in 9 bands instead of 5.** Matched against presets whose real settings are published, the old score let a
+  boxy bump around 300 Hz and a fizzy top above 10 kHz hide inside one wide band. With 9 bands they count. In a blind test the new
+  runs sounded as close or closer to the record in 4 parts of 5. A new run's score reads higher for the same sound: compare scores
+  only between runs made with the same version.
+- **Solos get more gain.** The rig research now calls a lead with sustain *high gain* on a classic rock or pop record too. When a
+  *clean* or *crunch* run ends with the gain at the top of what that character allows, the run page says so, and **New run in high
+  gain** (or *in crunch*) opens the run window with the same rig and that character already chosen.
+- **The guitar to imitate:** with RoFormer installed the list offers only the opened guitars (the plain separations and the Demucs
+  guitar are no longer listed). The guitar a part uses is always shown.
+
+**Ear tweaks**
+- **Set without trying**: when you already know what a tweak will do, save it on the run without reamping it; the next ⟲ Recall
+  puts it on your unit.
+- The Home lists the songs whose ear tweaks are not on your unit yet. **⟲ Recall all** goes through them one song at a time; SEAR
+  never saves, you save each one on your unit.
+
+**Also**
+- The Library's score colours follow the new scale (green up to 0.6, orange up to 1.2 for a new run).
+- ⚙ Settings shows only the switches with a musical meaning.
+
 ## 1.4.0 — 2026-11-19
 
 **Faster on the unit** (FM3, FM9 and Axe-Fx III, each checked on a real unit)
