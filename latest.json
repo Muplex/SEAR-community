@@ -1,14 +1,14 @@
 {
-  "version": "1.4.0",
-  "date": "2026-11-19",
-  "notes": "Faster on the unit (FM3, FM9, Axe-Fx III), firmware updates checked by SEAR itself, problem reports sent to the developer (off in Settings), the opened reference for new parts.",
+  "version": "1.4.1",
+  "date": "2026-11-22",
+  "notes": "The score listens in 9 bands (less boxy, less fizzy), solos get more gain, ear tweaks can be set without trying and sent to the unit with Recall all.",
   "runtime": "880d8db19f32ce3b",
   "assets": {
     "app": {
-      "name": "SEAR-update-app-1.4.0.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.4.0/SEAR-update-app-1.4.0.zip",
-      "size": 121182900,
-      "sha256": "bb32f80f40aedb8bb619362a851e26046f155621e0aa8edadf01d31ec6cfae45"
+      "name": "SEAR-update-app-1.4.1.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.4.1/SEAR-update-app-1.4.1.zip",
+      "size": 121238095,
+      "sha256": "9796cc9366fb4c40fb98c9b8aec01140afeabbde50debee7b7c5682cae58e545"
     },
     "runtime": {
       "name": "SEAR-update-runtime-880d8db19f32ce3b.zip",
@@ -17,5 +17,5 @@
       "sha256": "0a4b03833f9c091a8150306c64dd240cafe1c72edd2360a975486f0334ebfd6f"
     }
   },
-  "signature": "/TYvY19Fn5vYV395icDuCN074rsGvfg6F9hQwS1y9txxKMH3Rd8HJ9L/rJkT+FLHK9FzV4HjjpE/GH+BZtW6Ag=="
+  "signature": "uS2dPnaU092gr7d+XbDQJsmaN8V/sDeXWWeA3z6dlaqOAkKk47IqmFOJohvjCnHIK4K3c7TIY4RE25veFAo/Cg=="
 }
