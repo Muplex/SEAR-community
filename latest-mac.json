@@ -1,14 +1,14 @@
 {
-  "version": "1.4.1-mac.ci.3",
+  "version": "1.4.1-mac.ci.4",
   "date": "2026-12-03",
-  "notes": "Mac round 2: a deeper device check (reamp repeatability, every channel path checked scene by scene) and the cab catalog measured on this Mac.",
+  "notes": "The RoFormer add-on now installs on a Mac (it took the Windows Python). Otherwise the same as 1.4.1-mac.ci.3.",
   "runtime": "3743999c6222d1a7",
   "assets": {
     "app": {
-      "name": "SEAR-mac-update-app-1.4.1-mac.ci.3.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/mac-v1.4.1-mac.ci.3/SEAR-mac-update-app-1.4.1-mac.ci.3.zip",
-      "size": 121222448,
-      "sha256": "0c1a6bf7d2499989ba2ce3afdbc6a0d6fe56b5106d698b3bb50a9e60fc704e99"
+      "name": "SEAR-mac-update-app-1.4.1-mac.ci.4.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/mac-v1.4.1-mac.ci.4/SEAR-mac-update-app-1.4.1-mac.ci.4.zip",
+      "size": 121223986,
+      "sha256": "4c95a8b794778fe29413ac1f00f93aea1e4c39f4872b3b7260a31c4803cb954e"
     },
     "runtime": {
       "name": "SEAR-mac-update-runtime-3743999c6222d1a7.zip",
@@ -17,5 +17,5 @@
       "sha256": "15df5d8c6c62249edd9e4e69cec0182a4fd37011ff26cef9f2836194b88225c2"
     }
   },
-  "signature": "lnIoPicAknzaK2oVH3eQe0pBOpQR/NsvidQFQh4S1azvZgsxvPiGmncoy/OlY48i5ryigKgLbj7mYpmo2HO8AA=="
+  "signature": "otAvz47er/X0UH2c2gqPN+urwTmcIkyOJza8MRonb2FVTmtRjV7Nie1IqnCu91v2EDL6Mb94ZfSYPAphOYcqDw=="
 }
