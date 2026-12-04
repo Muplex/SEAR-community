@@ -1,14 +1,14 @@
 {
-  "version": "1.4.1-mac.ci.5",
+  "version": "1.4.1-mac.ci.6",
   "date": "2026-12-04",
-  "notes": "On a Mac the reamp's input check now waits for the Mac's longer audio round trip (round 2 stopped at 6 %). Otherwise the same as 1.4.1-mac.ci.4.",
+  "notes": "On a Mac every reamp now checks that the unit's audio comes back unaltered: a capture taken while the Mac's audio path resamples is taken again, then refused with what to do. The cab measurement measures again the IRs taken in that state. Otherwise the same as 1.4.1-mac.ci.5.",
   "runtime": "3743999c6222d1a7",
   "assets": {
     "app": {
-      "name": "SEAR-mac-update-app-1.4.1-mac.ci.5.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/mac-v1.4.1-mac.ci.5/SEAR-mac-update-app-1.4.1-mac.ci.5.zip",
-      "size": 121223993,
-      "sha256": "4a98423b28da1951d8c14806824588f970233d09cdf9e06fc38e453242029806"
+      "name": "SEAR-mac-update-app-1.4.1-mac.ci.6.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/mac-v1.4.1-mac.ci.6/SEAR-mac-update-app-1.4.1-mac.ci.6.zip",
+      "size": 121229294,
+      "sha256": "e5585c7542e529f39f9e8b4ca7c4c5ecbd6d334bf81c58734231166de6c48301"
     },
     "runtime": {
       "name": "SEAR-mac-update-runtime-3743999c6222d1a7.zip",
@@ -17,5 +17,5 @@
       "sha256": "15df5d8c6c62249edd9e4e69cec0182a4fd37011ff26cef9f2836194b88225c2"
     }
   },
-  "signature": "xr5+Hy1xPi+lJK5Ool1wVJeDpu/8Ae4m/G3AGaj75vJI3bEKaAN8+jg49MSK3TuzPYjuoXGzjoWjOMsl8yxoBw=="
+  "signature": "VsfDVxOoBhWz3pxrYhcwi35ZFtNNt9wQKZXozDhwiiWyGCjyY41CZbt/6P9Ryqt+wN5qXxmaZa/k1mZedfk1Dg=="
 }
