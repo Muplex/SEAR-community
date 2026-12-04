@@ -1,14 +1,14 @@
 {
-  "version": "1.4.1-mac.ci.6",
+  "version": "1.4.1-mac.ci.7",
   "date": "2026-12-04",
-  "notes": "On a Mac every reamp now checks that the unit's audio comes back unaltered: a capture taken while the Mac's audio path resamples is taken again, then refused with what to do. The cab measurement measures again the IRs taken in that state. Otherwise the same as 1.4.1-mac.ci.5.",
+  "notes": "On a Mac SEAR now holds the unit for itself during each reamp, so another program using it as a microphone cannot cut its audio; a capture with holes, or one whose timing changed halfway, is taken again, then refused with what to do and which programs were using the unit. Otherwise the same as 1.4.1-mac.ci.6.",
   "runtime": "3743999c6222d1a7",
   "assets": {
     "app": {
-      "name": "SEAR-mac-update-app-1.4.1-mac.ci.6.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/mac-v1.4.1-mac.ci.6/SEAR-mac-update-app-1.4.1-mac.ci.6.zip",
-      "size": 121229294,
-      "sha256": "e5585c7542e529f39f9e8b4ca7c4c5ecbd6d334bf81c58734231166de6c48301"
+      "name": "SEAR-mac-update-app-1.4.1-mac.ci.7.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/mac-v1.4.1-mac.ci.7/SEAR-mac-update-app-1.4.1-mac.ci.7.zip",
+      "size": 121242678,
+      "sha256": "f1c38a55594438175b3d783e5a3e2b84ee7f24503cfe7f3e0feec30b2b736a0c"
     },
     "runtime": {
       "name": "SEAR-mac-update-runtime-3743999c6222d1a7.zip",
@@ -17,5 +17,5 @@
       "sha256": "15df5d8c6c62249edd9e4e69cec0182a4fd37011ff26cef9f2836194b88225c2"
     }
   },
-  "signature": "VsfDVxOoBhWz3pxrYhcwi35ZFtNNt9wQKZXozDhwiiWyGCjyY41CZbt/6P9Ryqt+wN5qXxmaZa/k1mZedfk1Dg=="
+  "signature": "Gjm88tmKdDUrS/3ITjWGGx4oICPRgnzwwSLuMY9xF/AFGFjcAhDyuKreipqwDDwqdDktrWtdojZmRzoZ5HUKBA=="
 }
