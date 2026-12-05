@@ -1,14 +1,14 @@
 {
   "version": "1.4.2",
   "date": "2026-12-05",
-  "notes": "The score reads its bands as power (closer highs), a song's recording is recognised from the audio, a chosen run goes to the unit with Recall all, and a guided tour for a first preset.",
+  "notes": "The score reads its bands as power (closer highs), a song's recording is recognised from the audio, a chosen run goes to the unit with Recall all, and a guided tour for a first preset. Lyrics that raced ahead of the song are fixed.",
   "runtime": "880d8db19f32ce3b",
   "assets": {
     "app": {
       "name": "SEAR-update-app-1.4.2.zip",
       "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.4.2/SEAR-update-app-1.4.2.zip",
-      "size": 121373932,
-      "sha256": "760e7376740ae2ae9392bd2785767a8a673faeec4c2b298bdb983d0c0fc8c9df"
+      "size": 121374242,
+      "sha256": "72fd5dfce2276db4919ce421e85a960fa1bf342d2156b3adb42844d96d77106f"
     },
     "runtime": {
       "name": "SEAR-update-runtime-880d8db19f32ce3b.zip",
@@ -17,5 +17,5 @@
       "sha256": "0a4b03833f9c091a8150306c64dd240cafe1c72edd2360a975486f0334ebfd6f"
     }
   },
-  "signature": "EjpnbxP+WpJGdechaOfsndqIV4FzWVOJ9zmeEdXHmLwGjxRr5DIQ1vZjL+tholDfS1bdmojFGhny5/8jMnAzBg=="
+  "signature": "B9Qd5cVZDKEobxijKRRSs1MK7oL9HyP1LHGvnIfOPUFUGzjLcQadW1tBiccdrlhKUS0btyU5Feqmg4MgbOO4Dg=="
 }

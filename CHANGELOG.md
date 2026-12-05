@@ -19,6 +19,9 @@ What changed in each SEAR version. The newest first. SEAR's own "Check for updat
   with AcoustID and MusicBrainz, from an audio fingerprint computed on your PC (never the audio). It does it by itself for every
   new song while your unit is idle; when several versions match, it asks you (🎵 *to check*). The rig research starts from it.
 - The singer's view finds more lyrics, and time-stamped lyrics follow the record's voice.
+- *(Fixed the same day.)* Some uploads of a song's time-stamped lyrics pack most of the song into a few seconds: the words raced
+  ahead of the music and ended long before it. SEAR no longer uses them: it takes a good upload of the same song or, with none,
+  spreads the words over the song. Lyrics already downloaded are corrected by themselves.
 - A new rig research of a part never overwrites the profile a run already uses.
 
 **Recall**
