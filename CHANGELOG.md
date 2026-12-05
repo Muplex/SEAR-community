@@ -3,6 +3,36 @@
 What changed in each SEAR version. The newest first. SEAR's own "Check for updates" and its automatic update read
 [`latest.json`](latest.json).
 
+## 1.4.2 — 2026-12-05
+
+**Tone**
+- **The score reads each band's power (rms) instead of its average level.** Where other instruments cover the guitar, its
+  separated copy loses part of the highs; read as power, that loss counts about half as much. On a bench with real separations
+  the right rig was found more often, and in a blind test the new runs sounded as close or closer to the record in 4 parts of 6.
+  Compare scores only between runs made the same way: a *Continue* of an older run keeps that run's scale.
+- **The ear tweaks also take back the final EQ's own fault.** *Boxy*, *fizzy*, *dull*, *doesn't cut through*, *muddy*, *boomy*
+  and *thin* first undo what the final EQ did in their region, then turn the amp.
+- The run page's line follows the result SEAR keeps (every step beat the noise), not the lowest single score.
+
+**Songs**
+- **🎵 The recording, recognised from the audio.** SEAR finds which recording a song is (studio or live, the original release)
+  with AcoustID and MusicBrainz, from an audio fingerprint computed on your PC (never the audio). It does it by itself for every
+  new song while your unit is idle; when several versions match, it asks you (🎵 *to check*). The rig research starts from it.
+- The singer's view finds more lyrics, and time-stamped lyrics follow the record's voice.
+- A new rig research of a part never overwrites the profile a run already uses.
+
+**Recall**
+- **Choosing a run lists the song for ⟲ Recall all** when your unit does not have that run yet: re-run songs go to the unit
+  with the same one-song-at-a-time sequence as the ear tweaks.
+
+**Getting started**
+- **A guided tour** of the screens at the first start (and from ⚙ Settings), and **Your first preset** on the Home: the six steps
+  from a song to a preset saved on your unit, with a coach inside the recording wizard.
+
+**Also**
+- *Delete the runs not in use* can also delete a song's earlier preparations (its own box, off by default).
+- The RoFormer install stops with a clear message when a package does not work, and keeps the weights already downloaded.
+
 ## 1.4.1 — 2026-11-22
 
 **Tone**

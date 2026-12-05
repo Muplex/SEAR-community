@@ -43,14 +43,17 @@ SEAR's source code is not here. SEAR is free.
 
 > 🇮🇹 Più sotto c'è un riassunto in italiano.
 
-> **Status: SEAR 1.4.1, Windows only — an FM3 with firmware 13.00, an FM9 with firmware 12.00 or an Axe-Fx III with firmware 33.01 or 33.02.**
+> **Status: SEAR 1.4.2, Windows — an FM3 with firmware 13.00, an FM9 with firmware 12.00 or an Axe-Fx III with firmware 33.01 or 33.02.**
 > SEAR reads the firmware: a version it does not know yet is checked by SEAR itself from your editor's files and used at once when nothing
 > SEAR relies on has moved; otherwise it waits for the developer's check. It is tested on one FM3, one FM9 and one Axe-Fx III so far:
-> please report what goes wrong.
+> please report what goes wrong. **SEAR for Mac** (Apple Silicon) is being tested with a few testers.
 
 ## What SEAR does
 
-- **Your songs, your takes.** Add a song from your PC (MP3, WAV, FLAC, M4A). Record your DI inside SEAR while the record
+- **New here?** A guided tour shows the screens at the first start, and **Your first preset** on the Home walks you from a
+  song to a preset saved on your unit, step by step.
+- **Your songs, your takes.** Add a song from your PC (MP3, WAV, FLAC, M4A). SEAR recognises which recording it is (studio or
+  live, the original release) from the audio, and the rig research starts from it. Record your DI inside SEAR while the record
   plays: SEAR measures the latency and places every take exactly in the song. You can change the record's key and speed to
   practise. Every record starts at the same volume, set from its own loudness, and the file itself is never changed.
 - **The right 6 seconds.** SEAR tunes on a 6-second window of each section. It reads your take and proposes a window that
@@ -72,7 +75,8 @@ SEAR's source code is not here. SEAR is free.
 - **👂 Tweak by ear.** *Boxy*, *dull*, *fizzy*, *thin*, *muddy*, *boomy*, *doesn't cut through*, *more gain*, *too wet*, *too
   quiet*… SEAR plays two ready-made corrections on your FM3 for you to compare with the record, at the volume of the run as it
   is now. The one you keep stays with that run, and every recall applies it again. Already know what a tweak does? Set it
-  without trying, and **⟲ Recall all** sends every song's tweaks to the unit, one song at a time.
+  without trying, and **⟲ Recall all** sends to the unit, one song at a time, every song it does not have as it is now: a
+  tweak kept, or a new run chosen.
 - **🎸 Play along.** The record, or the record **without its guitar**, plays from the FM3 (its OUT 1 and headphone jack)
   while you play through your song preset, and SEAR **switches the scenes** at the points you marked on a coloured scene bar.
 - **🎤 Setlists and the Stage.** Build your setlists, check them with a traffic light, and play the evening on the Stage:
@@ -135,7 +139,9 @@ SEAR runs on your PC and its page is only on your own computer. It goes online o
 (here, on GitHub), to send problem reports and the result of a check of a firmware it does not know yet to its developer
 (through SEAR's relay, into his private repository — both on by default, off in ⚙ Settings; never your folders, name, songs'
 audio or cab names), for band / album pictures (Wikipedia, MusicBrainz — on by default, off in ⚙ Settings), for the lyrics
-of the singer's view (LRCLIB, with artist, title, album and length only — on by default, off in ⚙ Settings) and, only if
+of the singer's view (LRCLIB, with artist, title, album and length only — on by default, off in ⚙ Settings), to recognise
+each song's recording (AcoustID and MusicBrainz, with an audio fingerprint computed on your PC and the length, never the audio —
+on by default, off in ⚙ Settings) and, only if
 you ask for it, to install the optional RoFormer separator or the rhythm reader (Hugging Face). No tracking, no account.
 Details: the `EULA.md` in SEAR's folder.
 
@@ -149,12 +155,14 @@ SEAR is free. If it helps your tone, a voluntary donation helps keep it growing:
 
 ## In italiano
 
-**SEAR** è un'app gratuita per Windows che ti aiuta a ottenere sull'FM3, sull'FM9 o sull'Axe-Fx III il suono di chitarra di un disco: suoni la parte
+**SEAR** è un'app gratuita per Windows (la versione per Mac è in prova) che ti aiuta a ottenere sull'FM3, sull'FM9 o sull'Axe-Fx III il suono di chitarra di un disco: suoni la parte
 sopra il disco, SEAR separa la chitarra del disco, prova dei rig sul **tuo** FM3, ne regola le manopole misurando il suono
 e lascia il risultato nel preset di lavoro, che salvi tu. Questo repository è la casa pubblica di SEAR (download nelle
 Releases, note di versione, segnalazioni, idee, domande); il codice non è qui.
 
 - **Cosa fa:**
+  - un giro guidato delle schermate al primo avvio e, nella Home, **Il tuo primo preset**: dalla canzone al preset salvato, passo passo;
+  - SEAR riconosce dall'audio quale registrazione è la canzone (studio o live, l'uscita originale) e la ricerca del rig parte da lì;
   - registri la tua DI sopra il disco (MP3, WAV, FLAC, M4A, ognuno allo stesso volume);
   - SEAR propone i 6 secondi che contengono i tuoi modi di suonare (palm-mute, note gravi e acute, parti piano);
   - fa la ricerca del rig con la tua AI (controllando la frase della fonte che nomina l'ampli), oppure componi tu il rig sulla griglia,
@@ -162,7 +170,7 @@ Releases, note di versione, segnalazioni, idee, domande); il codice non è qui.
   - un run già buono si continua invece di ripartire da zero;
   - mette una canzone intera in un preset (una scena per sezione) con ⟲ Richiama;
   - 👂 ritocchi a orecchio (*inscatolato*, *spento*, *zanzaroso*, *magro*, *fangoso*, *non buca*, *più gain*…), anche con **Imposta senza
-    provare**, e **⟲ Richiama tutte** per portarli sull'unità una canzone alla volta;
+    provare**, e **⟲ Richiama tutte** per portare sull'unità, una canzone alla volta, ritocchi e run nuovi scelti;
   - 🎸 **Suona con il brano**: il disco, anche senza la sua chitarra, esce dall'FM3 e SEAR cambia le scene nei punti che hai segnato;
   - 🎤 **Le mie scalette** e il **Palco**: il semaforo controlla la serata, SEAR prepara il rig di ogni brano nella pausa, il
     batterista vede i battiti e le battute veri del brano, il cantante il testo (da LRCLIB, disattivabile nelle Impostazioni);

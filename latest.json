@@ -1,14 +1,14 @@
 {
-  "version": "1.4.1",
-  "date": "2026-11-22",
-  "notes": "The score listens in 9 bands (less boxy, less fizzy), solos get more gain, ear tweaks can be set without trying and sent to the unit with Recall all.",
+  "version": "1.4.2",
+  "date": "2026-12-05",
+  "notes": "The score reads its bands as power (closer highs), a song's recording is recognised from the audio, a chosen run goes to the unit with Recall all, and a guided tour for a first preset.",
   "runtime": "880d8db19f32ce3b",
   "assets": {
     "app": {
-      "name": "SEAR-update-app-1.4.1.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.4.1/SEAR-update-app-1.4.1.zip",
-      "size": 121238095,
-      "sha256": "9796cc9366fb4c40fb98c9b8aec01140afeabbde50debee7b7c5682cae58e545"
+      "name": "SEAR-update-app-1.4.2.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.4.2/SEAR-update-app-1.4.2.zip",
+      "size": 121373932,
+      "sha256": "760e7376740ae2ae9392bd2785767a8a673faeec4c2b298bdb983d0c0fc8c9df"
     },
     "runtime": {
       "name": "SEAR-update-runtime-880d8db19f32ce3b.zip",
@@ -17,5 +17,5 @@
       "sha256": "0a4b03833f9c091a8150306c64dd240cafe1c72edd2360a975486f0334ebfd6f"
     }
   },
-  "signature": "uS2dPnaU092gr7d+XbDQJsmaN8V/sDeXWWeA3z6dlaqOAkKk47IqmFOJohvjCnHIK4K3c7TIY4RE25veFAo/Cg=="
+  "signature": "EjpnbxP+WpJGdechaOfsndqIV4FzWVOJ9zmeEdXHmLwGjxRr5DIQ1vZjL+tholDfS1bdmojFGhny5/8jMnAzBg=="
 }
