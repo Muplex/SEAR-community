@@ -1,14 +1,14 @@
 {
-  "version": "1.4.1-mac.ci.7",
-  "date": "2026-12-04",
-  "notes": "On a Mac SEAR now holds the unit for itself during each reamp, so another program using it as a microphone cannot cut its audio; a capture with holes, or one whose timing changed halfway, is taken again, then refused with what to do and which programs were using the unit. Otherwise the same as 1.4.1-mac.ci.6.",
+  "version": "1.4.2-mac.ci.8",
+  "date": "2026-12-07",
+  "notes": "Fixes the blank page of 1.4.1-mac.ci.7 (a mistake in the page's code). Also brings everything since: the guided tour, «Your first preset», a chosen run waiting for «Recall all», repaired lyrics timing, and the other 1.4.2 changes.",
   "runtime": "3743999c6222d1a7",
   "assets": {
     "app": {
-      "name": "SEAR-mac-update-app-1.4.1-mac.ci.7.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/mac-v1.4.1-mac.ci.7/SEAR-mac-update-app-1.4.1-mac.ci.7.zip",
-      "size": 121242678,
-      "sha256": "f1c38a55594438175b3d783e5a3e2b84ee7f24503cfe7f3e0feec30b2b736a0c"
+      "name": "SEAR-mac-update-app-1.4.2-mac.ci.8.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/mac-v1.4.2-mac.ci.8/SEAR-mac-update-app-1.4.2-mac.ci.8.zip",
+      "size": 121267686,
+      "sha256": "da97803da63a713d9af15e3894c379a2a34595e312962043ea4aa8ea7550600b"
     },
     "runtime": {
       "name": "SEAR-mac-update-runtime-3743999c6222d1a7.zip",
@@ -17,5 +17,5 @@
       "sha256": "15df5d8c6c62249edd9e4e69cec0182a4fd37011ff26cef9f2836194b88225c2"
     }
   },
-  "signature": "Gjm88tmKdDUrS/3ITjWGGx4oICPRgnzwwSLuMY9xF/AFGFjcAhDyuKreipqwDDwqdDktrWtdojZmRzoZ5HUKBA=="
+  "signature": "qGvaoavf7l4bjmRNNdG64zupG8/Yi8QXFfoJDWvAfC72fWlLuLFJzFqCytrF81v8ZWddS7mDbT+9Gz5W1FyPAw=="
 }
