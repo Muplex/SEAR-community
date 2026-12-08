@@ -1,21 +1,21 @@
 {
-  "version": "1.4.2-mac.ci.8",
-  "date": "2026-12-07",
-  "notes": "Fixes the blank page of 1.4.1-mac.ci.7 (a mistake in the page's code). Also brings everything since: the guided tour, «Your first preset», a chosen run waiting for «Recall all», repaired lyrics timing, and the other 1.4.2 changes.",
-  "runtime": "3743999c6222d1a7",
+  "version": "1.5.0",
+  "date": "2026-12-08",
+  "notes": "SEAR 1.5.0 for the Mac: a rebuilt runtime with no Windows libraries, first-use reports for an FM9 or an Axe-Fx III, and the round-3 fixes.",
+  "runtime": "99cb2d2b361345ad",
   "assets": {
     "app": {
-      "name": "SEAR-mac-update-app-1.4.2-mac.ci.8.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/mac-v1.4.2-mac.ci.8/SEAR-mac-update-app-1.4.2-mac.ci.8.zip",
-      "size": 121267686,
-      "sha256": "da97803da63a713d9af15e3894c379a2a34595e312962043ea4aa8ea7550600b"
+      "name": "SEAR-mac-update-app-1.5.0.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/mac-v1.5.0/SEAR-mac-update-app-1.5.0.zip",
+      "size": 121272491,
+      "sha256": "89595e45609d4fb1cf9e59d12c73c6a139c592738b9d780088a7da005304d58a"
     },
     "runtime": {
-      "name": "SEAR-mac-update-runtime-3743999c6222d1a7.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/mac-v1.4.1-mac.ci.3/SEAR-mac-update-runtime-3743999c6222d1a7.zip",
-      "size": 218068897,
-      "sha256": "15df5d8c6c62249edd9e4e69cec0182a4fd37011ff26cef9f2836194b88225c2"
+      "name": "SEAR-mac-update-runtime-99cb2d2b361345ad.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/mac-v1.5.0/SEAR-mac-update-runtime-99cb2d2b361345ad.zip",
+      "size": 217168433,
+      "sha256": "7a2f4789d3b1d512d63bef5986f6ad08d186b4bc813207a8fcf99fd9102743ec"
     }
   },
-  "signature": "qGvaoavf7l4bjmRNNdG64zupG8/Yi8QXFfoJDWvAfC72fWlLuLFJzFqCytrF81v8ZWddS7mDbT+9Gz5W1FyPAw=="
+  "signature": "jXdcdFveGsKg7z303AJhSAMuV37OF+0DdvDjaeQjp1YZRs6pWwslB22fq9e/kzz8xDPj8qNAVXFKtibmM4B6Cw=="
 }
