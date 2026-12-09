@@ -1,21 +1,21 @@
 {
-  "version": "1.4.2",
-  "date": "2026-12-05",
-  "notes": "The score reads its bands as power (closer highs), a song's recording is recognised from the audio, a chosen run goes to the unit with Recall all, and a guided tour for a first preset. Lyrics that raced ahead of the song are fixed.",
-  "runtime": "880d8db19f32ce3b",
+  "version": "1.5.0",
+  "date": "2026-12-09",
+  "notes": "SEAR now runs on a Mac too. On Windows: faster scene channels on the FM3 (a new runtime), play along on both outputs, and the Library shows the runs that could still improve.",
+  "runtime": "8c2cc2f1fb5d7cf7",
   "assets": {
     "app": {
-      "name": "SEAR-update-app-1.4.2.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.4.2/SEAR-update-app-1.4.2.zip",
-      "size": 121374242,
-      "sha256": "72fd5dfce2276db4919ce421e85a960fa1bf342d2156b3adb42844d96d77106f"
+      "name": "SEAR-update-app-1.5.0.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.5.0/SEAR-update-app-1.5.0.zip",
+      "size": 121363010,
+      "sha256": "81651e543aca942778ea93311f6600bbce568ba1d46291d85f7b0862bdde1ffa"
     },
     "runtime": {
-      "name": "SEAR-update-runtime-880d8db19f32ce3b.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.4.0/SEAR-update-runtime-880d8db19f32ce3b.zip",
-      "size": 271505574,
-      "sha256": "0a4b03833f9c091a8150306c64dd240cafe1c72edd2360a975486f0334ebfd6f"
+      "name": "SEAR-update-runtime-8c2cc2f1fb5d7cf7.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.5.0/SEAR-update-runtime-8c2cc2f1fb5d7cf7.zip",
+      "size": 271506914,
+      "sha256": "2d1fb6c1afa9d86cf5fbfa2f802db5f24cbce09ace0f060c8235c08615444eec"
     }
   },
-  "signature": "B9Qd5cVZDKEobxijKRRSs1MK7oL9HyP1LHGvnIfOPUFUGzjLcQadW1tBiccdrlhKUS0btyU5Feqmg4MgbOO4Dg=="
+  "signature": "wNktzdA/ZI47LEtZBH3jq3yOHhKeo4vbUcAatoJFKmZv8HHFuaySqCToPyc7pdOfIRpTAm9d7ZQzZuq8rBYSAw=="
 }

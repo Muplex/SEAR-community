@@ -43,10 +43,11 @@ SEAR's source code is not here. SEAR is free.
 
 > 🇮🇹 Più sotto c'è un riassunto in italiano.
 
-> **Status: SEAR 1.4.2, Windows — an FM3 with firmware 13.00, an FM9 with firmware 12.00 or an Axe-Fx III with firmware 33.01 or 33.02.**
+> **Status: SEAR 1.5.0, Windows and Mac (Apple Silicon) — an FM3 with firmware 13.00, an FM9 with firmware 12.00 or an Axe-Fx III with firmware 33.01 or 33.02.**
 > SEAR reads the firmware: a version it does not know yet is checked by SEAR itself from your editor's files and used at once when nothing
-> SEAR relies on has moved; otherwise it waits for the developer's check. It is tested on one FM3, one FM9 and one Axe-Fx III so far:
-> please report what goes wrong. **SEAR for Mac** (Apple Silicon) is being tested with a few testers.
+> SEAR relies on has moved; otherwise it waits for the developer's check. It is tested on one FM3, one FM9 and one Axe-Fx III so far,
+> and on a Mac with an FM3 (an FM9 or an Axe-Fx III on a Mac is a first use: SEAR reports how its jobs went to the developer):
+> please report what goes wrong.
 
 ## What SEAR does
 
@@ -86,9 +87,10 @@ SEAR's source code is not here. SEAR is free.
 
 ## What you need
 
-- **Windows 10 or 11, 64-bit**, about 3 GB of free disk space (5 GB with the optional RoFormer separator).
+- **Windows 10 or 11, 64-bit**, or **a Mac with Apple Silicon** (M1 or later) and **macOS 13** or later; about 3 GB of free
+  disk space (5 GB with the optional RoFormer separator).
 - **An FM3 with firmware 13.00, an FM9 with firmware 12.00 or an Axe-Fx III with firmware 33.01 / 33.02**, connected by USB, with its USB audio driver — it is
-  installed with **FM3-Edit** / **FM9-Edit** / **Axe-Edit III** (free, from the maker's site).
+  installed with **FM3-Edit** / **FM9-Edit** / **Axe-Edit III** (free, from the maker's site). A Mac needs no driver.
 - **Open FM3-Edit (FM9-Edit for an FM9, Axe-Edit III for an Axe-Fx III) once with the device connected before SEAR's first start**, and let it read the
   device. SEAR reads its parameter tables from the editor's data on your PC (they are not included in SEAR). After a
   firmware update, do it again.
@@ -98,7 +100,9 @@ SEAR's source code is not here. SEAR is free.
 
 ## Install
 
-1. Download the newest `SEAR-<version>.zip` from [Releases](../../releases).
+### Windows
+
+1. Download `SEAR-<version>.zip` from the [latest release](../../releases/latest).
 2. Extract the **whole folder** anywhere you like, for example in Documents. The path must not contain `%` or `^`.
 3. Double-click **SEAR.exe** (the squirrel). SEAR opens in your browser, and its icon appears next to the clock: click it to
    open SEAR again, right-click it → **Quit SEAR** to close it.
@@ -106,12 +110,27 @@ SEAR's source code is not here. SEAR is free.
 **Windows SmartScreen** may say *"Windows protected your PC"*: SEAR is not signed with a paid certificate yet. Click
 **More info** → **Run anyway**. Everything SEAR writes stays inside its folder (`data\`); to uninstall, delete the folder.
 
+### Mac
+
+1. Download `SEAR-mac-arm64-<version>.zip` from [SEAR 1.5.0 for the Mac](../../releases/tag/mac-v1.5.0) (the Mac's releases
+   are the `mac-v…` ones).
+2. Unzip it, move **SEAR.app** into Applications and open it. SEAR is not notarized by Apple, so macOS stops it the first
+   time: **System Settings → Privacy & Security → "SEAR was blocked" → Open Anyway**.
+3. SEAR installs itself into `~/Library/Application Support/SEAR` (the program and your data), opens in your browser and shows
+   an icon in the menu bar (*Open SEAR* / *Quit SEAR*). The first time it records the unit, macOS asks whether SEAR may use
+   the microphone: choose **Allow** (SEAR records only the unit's USB audio; without it every capture is silent).
+
+On a Mac, quit the editor (Cmd+Q) while SEAR works, don't make the unit the Mac's sound output, and close the programs and web
+pages that use it as their microphone. If SEAR ever stops with a card asking you to unplug the unit's USB cable and plug it
+back in, do that and run again: the Mac's audio path had started converting the sample rate.
+
 **Before SEAR builds a rig, load an EMPTY preset on the FM3.** SEAR never saves to the FM3 by itself: you save the result
 when you like it. Back up your presets first (FM3-Edit or the FM3's own backup).
 
 ## Updates
 
-SEAR updates itself. At start (and every few hours while it is open) it checks [`latest.json`](latest.json) here; when a
+SEAR updates itself. At start (and every few hours while it is open) it checks [`latest.json`](latest.json) here
+([`latest-mac.json`](latest-mac.json) on a Mac); when a
 newer version is out it downloads it, checks the author's signature and every file's checksum, and the page shows
 **"Restart to update"**. Nothing is installed until you press it, never while the FM3 is in use, and your songs, runs and
 settings are kept. What changed in each version: [CHANGELOG.md](CHANGELOG.md).
@@ -135,7 +154,7 @@ settings are kept. What changed in each version: [CHANGELOG.md](CHANGELOG.md).
 
 ## Privacy
 
-SEAR runs on your PC and its page is only on your own computer. It goes online only to check for and download updates
+SEAR runs on your computer and its page is only there. It goes online only to check for and download updates
 (here, on GitHub), to send problem reports and the result of a check of a firmware it does not know yet to its developer
 (through SEAR's relay, into his private repository — both on by default, off in ⚙ Settings; never your folders, name, songs'
 audio or cab names), for band / album pictures (Wikipedia, MusicBrainz — on by default, off in ⚙ Settings), for the lyrics
@@ -155,7 +174,7 @@ SEAR is free. If it helps your tone, a voluntary donation helps keep it growing:
 
 ## In italiano
 
-**SEAR** è un'app gratuita per Windows (la versione per Mac è in prova) che ti aiuta a ottenere sull'FM3, sull'FM9 o sull'Axe-Fx III il suono di chitarra di un disco: suoni la parte
+**SEAR** è un'app gratuita per Windows e per Mac (Apple Silicon) che ti aiuta a ottenere sull'FM3, sull'FM9 o sull'Axe-Fx III il suono di chitarra di un disco: suoni la parte
 sopra il disco, SEAR separa la chitarra del disco, prova dei rig sul **tuo** FM3, ne regola le manopole misurando il suono
 e lascia il risultato nel preset di lavoro, che salvi tu. Questo repository è la casa pubblica di SEAR (download nelle
 Releases, note di versione, segnalazioni, idee, domande); il codice non è qui.
@@ -175,13 +194,17 @@ Releases, note di versione, segnalazioni, idee, domande); il codice non è qui.
   - 🎤 **Le mie scalette** e il **Palco**: il semaforo controlla la serata, SEAR prepara il rig di ogni brano nella pausa, il
     batterista vede i battiti e le battute veri del brano, il cantante il testo (da LRCLIB, disattivabile nelle Impostazioni);
   - 🎛 misura un rig fatto da te.
-- **Serve:** Windows 10/11 a 64 bit, un FM3 con firmware 13.00, un FM9 con firmware 12.00 o un Axe-Fx III con firmware 33.01 / 33.02 collegato via USB,
+- **Serve:** Windows 10/11 a 64 bit oppure un Mac con Apple Silicon (M1 o successivo) e macOS 13 o successivo, un FM3 con firmware 13.00, un FM9 con firmware 12.00 o un Axe-Fx III con firmware 33.01 / 33.02 collegato via USB,
   **FM3-Edit (FM9-Edit per l'FM9, Axe-Edit III per l'Axe-Fx III) aperto una volta con il dispositivo collegato prima del primo avvio** (SEAR legge da lì
   le tabelle dei parametri), l'editor chiuso mentre SEAR lavora, una tua chat AI (Claude o ChatGPT) per la ricerca del
   rig.
-- **Installazione:** scarica lo zip dalle [Releases](../../releases), estrai tutta la cartella, doppio clic su
+- **Installazione su Windows:** scarica `SEAR-<versione>.zip` dall'[ultima release](../../releases/latest), estrai tutta la cartella, doppio clic su
   **SEAR.exe**. Se Windows dice *"PC protetto"*: **Ulteriori informazioni** → **Esegui comunque** (SEAR non è ancora
   firmato con un certificato a pagamento). Per disinstallare basta cancellare la cartella.
+- **Sul Mac:** scarica `SEAR-mac-arm64-<versione>.zip` da [SEAR 1.5.0 for the Mac](../../releases/tag/mac-v1.5.0) (le release
+  del Mac sono quelle `mac-v…`), sposta **SEAR.app** in Applicazioni e aprila. La prima volta macOS la blocca (SEAR non è
+  autenticata da Apple): **Impostazioni di Sistema → Privacy e sicurezza → Apri comunque**. Quando SEAR registra l'unità la
+  prima volta, macOS chiede il permesso per il microfono: **Consenti** (SEAR registra solo l'audio USB dell'unità).
 - **Aggiornamenti:** automatici; SEAR scarica la versione nuova, ne controlla la firma e ti propone **"Riavvia per
   aggiornare"**. Canzoni, run e impostazioni restano.
 - **Problemi:** quando un lavoro fallisce per un errore che SEAR non sa spiegare, SEAR manda da solo la segnalazione allo
@@ -194,7 +217,7 @@ Releases, note di versione, segnalazioni, idee, domande); il codice non è qui.
 
 SEAR is an independent project, not affiliated with, endorsed or sponsored by Fractal Audio Systems. FM3, FM9, FM3-Edit,
 FM9-Edit, Axe-Fx and Axe-Edit are trademarks of Fractal Audio Systems, named here only to identify the hardware SEAR works with. Windows is a
-trademark of Microsoft. ASIO is a trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries.
+trademark of Microsoft. Mac and macOS are trademarks of Apple Inc. ASIO is a trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries.
 
 
 ```

@@ -3,6 +3,37 @@
 What changed in each SEAR version. The newest first. SEAR's own "Check for updates" and its automatic update read
 [`latest.json`](latest.json).
 
+## 1.5.0 — 2026-12-09
+
+**SEAR for Mac**
+- **SEAR runs on a Mac** (Apple Silicon, M1 or later, macOS 13 or later): the same SEAR, with its own download
+  (`SEAR-mac-arm64-1.5.0.zip` in the release *SEAR 1.5.0 for the Mac*). It installs itself, lives in the menu bar and updates
+  itself as on Windows. No driver is needed. How to install it: the [README](README.md#mac).
+- Tested on a Mac with an FM3. **An FM9 or an Axe-Fx III on a Mac is a first use:** every job on the unit sends a short report to
+  SEAR's developer, whether it worked or not (never a song, a folder or your name; off with ⚙ Settings → *Reports to SEAR's
+  developer*), and an Axe-Fx III runs the device check before anything else.
+
+**Recall**
+- **Faster scene channels on the FM3.** When SEAR builds or recalls a song preset, each block gets its scene's channel with one
+  short message instead of the whole chain sent again: a three-scene song's channels in about 2 seconds instead of 10. On an FM9
+  or an Axe-Fx III it is a trial you can turn on in ⚙ Settings → *Try the fast channel change*: SEAR checks every block's
+  channel and goes back to the usual way by itself where one did not move.
+
+**Play along**
+- **🎸 Play along plays the record's left and right mixed on both outputs.** On one output of the unit (a mono monitor, the
+  band's mixer) you now hear the whole record, both guitars included.
+
+**Library**
+- **↗ Runs that could still improve.** The Library marks a run that reached its reamp limit while it was still getting closer;
+  *↗ Can improve* in the part opens the run window with *Continue* already chosen.
+- A song preset's score is one pill cut in segments, one per scene, each in its own colour. The guided tour has a new step on
+  reading the scores.
+
+**Also**
+- Problem reports also remove anything that looks like a long key or token.
+- This update downloads SEAR's runtime once more (the device server and the reamp helper are new): a larger download than an
+  app-only update.
+
 ## 1.4.2 — 2026-12-05
 
 **Tone**
