@@ -43,7 +43,7 @@ SEAR's source code is not here. SEAR is free.
 
 > 🇮🇹 Più sotto c'è un riassunto in italiano.
 
-> **Status: SEAR 1.5.0, Windows and Mac (Apple Silicon) — an FM3 with firmware 13.00, an FM9 with firmware 12.00 or an Axe-Fx III with firmware 33.01 or 33.02.**
+> **Status: SEAR 1.5.1, Windows and Mac (Apple Silicon) — an FM3 with firmware 13.00, an FM9 with firmware 12.00 or an Axe-Fx III with firmware 33.01 or 33.02.**
 > SEAR reads the firmware: a version it does not know yet is checked by SEAR itself from your editor's files and used at once when nothing
 > SEAR relies on has moved; otherwise it waits for the developer's check. It is tested on one FM3, one FM9 and one Axe-Fx III so far,
 > and on a Mac with an FM3 (an FM9 or an Axe-Fx III on a Mac is a first use: SEAR reports how its jobs went to the developer):
@@ -112,7 +112,7 @@ SEAR's source code is not here. SEAR is free.
 
 ### Mac
 
-1. Download `SEAR-mac-arm64-<version>.zip` from [SEAR 1.5.0 for the Mac](../../releases/tag/mac-v1.5.0) (the Mac's releases
+1. Download `SEAR-mac-arm64-<version>.zip` from [SEAR 1.5.1 for the Mac](../../releases/tag/mac-v1.5.1) (the Mac's releases
    are the `mac-v…` ones).
 2. Unzip it, move **SEAR.app** into Applications and open it. SEAR is not notarized by Apple, so macOS stops it the first
    time: **System Settings → Privacy & Security → "SEAR was blocked" → Open Anyway**.
@@ -201,7 +201,7 @@ Releases, note di versione, segnalazioni, idee, domande); il codice non è qui.
 - **Installazione su Windows:** scarica `SEAR-<versione>.zip` dall'[ultima release](../../releases/latest), estrai tutta la cartella, doppio clic su
   **SEAR.exe**. Se Windows dice *"PC protetto"*: **Ulteriori informazioni** → **Esegui comunque** (SEAR non è ancora
   firmato con un certificato a pagamento). Per disinstallare basta cancellare la cartella.
-- **Sul Mac:** scarica `SEAR-mac-arm64-<versione>.zip` da [SEAR 1.5.0 for the Mac](../../releases/tag/mac-v1.5.0) (le release
+- **Sul Mac:** scarica `SEAR-mac-arm64-<versione>.zip` da [SEAR 1.5.1 for the Mac](../../releases/tag/mac-v1.5.1) (le release
   del Mac sono quelle `mac-v…`), sposta **SEAR.app** in Applicazioni e aprila. La prima volta macOS la blocca (SEAR non è
   autenticata da Apple): **Impostazioni di Sistema → Privacy e sicurezza → Apri comunque**. Quando SEAR registra l'unità la
   prima volta, macOS chiede il permesso per il microfono: **Consenti** (SEAR registra solo l'audio USB dell'unità).

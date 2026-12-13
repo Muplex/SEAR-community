@@ -3,6 +3,42 @@
 What changed in each SEAR version. The newest first. SEAR's own "Check for updates" and its automatic update read
 [`latest.json`](latest.json).
 
+## 1.5.1 — 2026-12-13
+
+**🎸 Live waveform**
+- **Your guitar live, against the record.** The top bar's *🎸 Live waveform* (also in *🎸 Play along*, right of *⟲ Recall on
+  the FM3*) opens its own window: the sound coming back from your unit while you play, drawn over the record's separated guitar
+  at the same moment of the song. *Waveform* compares the shape (attacks, holds, pauses); *Spectrum* compares the colour of the
+  sound, your bars against the record's line, in 1/3, 1/6 or 1/12 octave bands.
+- About 30 pictures a second. Comparison tools: *Match the level*, *Measure* (an average over 2, 5 or 10 s of what you play),
+  *Difference* (you minus the record), peak hold, ❄ *Freeze*, the tilt, and a 📌 snapshot to compare against later.
+- **⏻ Listen to my guitar** turns the window on with no song playing, whenever you want (Input 1 stays on ANALOG).
+- The guided tour has a new step that shows it.
+
+**👂 Tweaks by ear**
+- **Written live on the unit**, as in the editor: a click sets the tweak on the preset at once (after checking it is the right
+  preset), its button stays lit in its colour, and you save it to the Library when you like it, with no recall in between.
+- The grid is in rows, each with its opposite (*too little | too much*): lows, mids, highs, gain, ambience, dynamics. A run's
+  tweaks already saved are lit when the window opens.
+- **New: *No sustain, the notes die*** (the opposite of *squashed*): more supply sag, and with *More* a little more master.
+  Never a gain knob.
+- **New: *Needs a push (boost)*** (FM3): the amp's Input Boost, kept apart from *Needs more gain*, with its own explanation. *Refit only the
+  final EQ* re-measures the final EQ on top of the tweaks without a new search.
+
+**Library**
+- **🎼 Export the backing track** from a song's page: the record without its voice, its guitar or both, as WAV or MP3, in a
+  folder you choose, with a progress bar.
+
+**Tone**
+- Every run and every recall now writes the amp's Input Boost (off unless a run or a 👂 tweak turns it on), so a boost set by
+  hand no longer leaks into other rigs. **A recall turns a hand-set boost off:** the 👂 *Needs a push (boost)* brings it back. On an
+  FM9 or an Axe-Fx III the boost is a trial, every write read back and reported.
+- The measured delay no longer mistakes the end of your take for a pause: fewer, drier repeats where the record has them.
+
+**Also**
+- This update downloads SEAR's runtime once more, on Windows and on the Mac (on Windows a new reamp helper for the live
+  window): a larger download than an app-only update.
+
 ## 1.5.0 — 2026-12-09
 
 **SEAR for Mac**

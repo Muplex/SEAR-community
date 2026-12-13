@@ -1,21 +1,21 @@
 {
-  "version": "1.5.0",
-  "date": "2026-12-09",
-  "notes": "SEAR now runs on a Mac too. On Windows: faster scene channels on the FM3 (a new runtime), play along on both outputs, and the Library shows the runs that could still improve.",
-  "runtime": "8c2cc2f1fb5d7cf7",
+  "version": "1.5.1",
+  "date": "2026-12-13",
+  "notes": "See your guitar live against the record (waveform and spectrum), ear tweaks written live on the unit with two new ones (no sustain, boost), and the backing track exported from a song's page.",
+  "runtime": "ed34f31d965b16a3",
   "assets": {
     "app": {
-      "name": "SEAR-update-app-1.5.0.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.5.0/SEAR-update-app-1.5.0.zip",
-      "size": 121363010,
-      "sha256": "81651e543aca942778ea93311f6600bbce568ba1d46291d85f7b0862bdde1ffa"
+      "name": "SEAR-update-app-1.5.1.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.5.1/SEAR-update-app-1.5.1.zip",
+      "size": 121429123,
+      "sha256": "70f0701ad3f8534f8c8c53e47dc7b6f570e2cdaa735f9e43b65abc3b689e220c"
     },
     "runtime": {
-      "name": "SEAR-update-runtime-8c2cc2f1fb5d7cf7.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.5.0/SEAR-update-runtime-8c2cc2f1fb5d7cf7.zip",
-      "size": 271506914,
-      "sha256": "2d1fb6c1afa9d86cf5fbfa2f802db5f24cbce09ace0f060c8235c08615444eec"
+      "name": "SEAR-update-runtime-ed34f31d965b16a3.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.5.1/SEAR-update-runtime-ed34f31d965b16a3.zip",
+      "size": 271513909,
+      "sha256": "6defcfe5b009c0f871778e68daf4413cf11f15f5cb971d8d8506b1e575d5db9d"
     }
   },
-  "signature": "wNktzdA/ZI47LEtZBH3jq3yOHhKeo4vbUcAatoJFKmZv8HHFuaySqCToPyc7pdOfIRpTAm9d7ZQzZuq8rBYSAw=="
+  "signature": "W2T8tfi20sUOQpILWlCe6tQxexT/bnZLoyGPZhSjw9y4BiKm9kqNK/DLrNR2J/Wxp+wqeDl8pSTPYdx8xQw5BA=="
 }
