@@ -1,14 +1,14 @@
 {
-  "version": "1.5.1",
-  "date": "2026-12-13",
-  "notes": "See your guitar live against the record (waveform and spectrum), ear tweaks written live on the unit with two new ones (no sustain, boost), and the backing track exported from a song's page.",
+  "version": "1.5.2",
+  "date": "2026-12-21",
+  "notes": "The chords above the lyrics, in the singer's view and on the Stage: read for your whole library from the Home, or for one setlist. Your unit's presets as tiles on the Home (a click loads one), the Home's tools in a group that closes, and the FM9's firmware 13.00.",
   "runtime": "ed34f31d965b16a3",
   "assets": {
     "app": {
-      "name": "SEAR-update-app-1.5.1.zip",
-      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.5.1/SEAR-update-app-1.5.1.zip",
-      "size": 121429123,
-      "sha256": "70f0701ad3f8534f8c8c53e47dc7b6f570e2cdaa735f9e43b65abc3b689e220c"
+      "name": "SEAR-update-app-1.5.2.zip",
+      "url": "https://github.com/Muplex/SEAR-community/releases/download/v1.5.2/SEAR-update-app-1.5.2.zip",
+      "size": 121481116,
+      "sha256": "975db6150af0647d43e215fb74ef9a548997b3b6a085d53514d0af11d7a1869f"
     },
     "runtime": {
       "name": "SEAR-update-runtime-ed34f31d965b16a3.zip",
@@ -17,5 +17,5 @@
       "sha256": "6defcfe5b009c0f871778e68daf4413cf11f15f5cb971d8d8506b1e575d5db9d"
     }
   },
-  "signature": "W2T8tfi20sUOQpILWlCe6tQxexT/bnZLoyGPZhSjw9y4BiKm9kqNK/DLrNR2J/Wxp+wqeDl8pSTPYdx8xQw5BA=="
+  "signature": "XkQYrM7hWVSoqKENkkGAPxQzaVZt1m9oa8OhM2Vo49aEyPyk1aAeqyYn91VgdOFt/qP/Rm7ME2+zlInUId1zBQ=="
 }

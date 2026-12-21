@@ -3,6 +3,51 @@
 What changed in each SEAR version. The newest first. SEAR's own "Check for updates" and its automatic update read
 [`latest.json`](latest.json).
 
+## 1.5.2 — 2026-12-21
+
+**🎸 The chords above the lyrics**
+- **For the rhythm guitarist and the bassist.** SEAR reads the chords you hear in the record, one per beat, and writes them above
+  the singer's words, in another font and colour; where nobody sings (intro, solo, ending) they become rows of bars. They scroll with
+  the song in the singer's view and on the Stage, the chord sounding now lit, the next one announced.
+- **Four views:** *Off*, *Simple* (majors and minors, keeping the aug, dim and 7th you hear), *Full* (every chord as read) and
+  *Bass* (the roots only). *Power chords* shows the majors and minors as C5.
+- **Corrected by ear:** click a chord to change it (all of it, or a bar from that beat on), *As read* takes it back, then *Mark the
+  chords checked*. Your corrections stay when the chords are read again.
+- **Read them** in the lyrics editor (*Read the chords*), for one setlist from its options (*🎸 Read the chords*), or for your whole
+  library from the Home (the card *🎸 The chords above the lyrics*): one song at a time in the background, on the PC, without the
+  unit. *■ Stop* finishes the song being read; next time the songs read already are skipped. About half the song's length each;
+  the chord model (17 MB, MIT licence) downloads the first time. Needs the record converted (play it once in the play along) and
+  its beats (the rhythm reader add-on, or the song's rhythm map).
+- One separation serves two jobs: a song whose voice was not read yet gets it too (*Align to the voice* comes for free), and
+  reading the chords again takes seconds.
+
+**🏠 Home**
+- **▦ My presets:** your unit's presets as tiles over the squirrel (number, name, the scenes with a name); a click loads that
+  preset on the unit, read back, nothing saved. The list is read only when you ask (*Read again*), never at start.
+- **🧰 SEAR's tools** in one group that opens and closes: closed, its line still says each tool's state (✓ ready / • to add) and
+  how many songs have their chords. SEAR remembers your choice.
+
+**👂 Tweaks by ear**
+- **🎚 Check the body:** not sure whether it's boxy, thin or muddy? Hear the run with a little less and a little more body (the
+  amp's bass only) next to the record, and say which is closest.
+
+**🎸 Live waveform**
+- **⧉ Keep on top** (Chrome / Edge): the live view in a small window that stays above the editor, your DAW or a video. The live
+  windows now open at a size that fits your screen.
+
+**Devices**
+- FM9 firmware 13.00 is built in; a parameter that firmware dropped (the amp's Preamp Hi Cut) is never written there.
+- A firmware check that has to wait for your editor now tells the developer too (the version only), so a new firmware is seen sooner.
+
+**Fixes and speed**
+- The Stage: a double tap on *next*, or *next* while a song is starting, no longer skips two songs or ends on the error screen.
+- An audio engine that cannot start (blocked by an antivirus, for example) no longer takes SEAR's page down: SEAR says so.
+- Every separation (the voice, the backing track, the preparations) is about a quarter faster on a PC with 8 threads and RAM
+  to spare, and the separator starts in half a second instead of seven, with exactly the same result.
+
+**Also**
+- An app-only update: the runtime is 1.5.1's, nothing large to download.
+
 ## 1.5.1 — 2026-12-13
 
 **🎸 Live waveform**
